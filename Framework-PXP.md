@@ -13,7 +13,7 @@
 	
 
 	    
-	<p dir="ltr">
+	<p >
 <span>
 <br >
 
