@@ -13,7 +13,11 @@
 	
 
 	    
-	<p dir="ltr"><span><br class="Apple-interchange-newline">"En el desarrollo de software, un Framework, es una estructura conceptual y tecnológica de soporte y reutilizable, &nbsp;en base a la cual otros proyectos de software son organizados y desarrollados"</span></p>
+	<p dir="ltr">
+<span>
+<br >
+
+"En el desarrollo de software, un Framework, es una estructura conceptual y tecnológica de soporte y reutilizable, &nbsp;en base a la cual otros proyectos de software son organizados y desarrollados"</span></p>
 <p dir="ltr">&nbsp;PXP es un &nbsp;Framework que proporciona una Arquitectura &nbsp;para la implementación de código, con estructuras y rutinas comunes prefabricadas, que facilitan el trabajo de desarrollo y mantenimiento, &nbsp;incrementando &nbsp;la calidad de los productos que soporta</p>
 <p dir="ltr">&nbsp;</p>
 <p dir="ltr"><span>Está desarrollado bajo la arquitectura Modelo-Vista-Control.</span><span> &nbsp;</span></p>
