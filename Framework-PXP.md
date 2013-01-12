@@ -1,21 +1,12 @@
 `<div id="comp-i">
-                        <div class="item-page">
-		<h2 class="item-page-title">
-								<a href="/index.php/es/topmenu-productos/pxp">
-						FRAMEWORK PXP</a>
-						</h2>
+ <div class="item-page">
+<h2 class="item-page-title">
+<a href="/index.php/es/topmenu-productos/pxp">FRAMEWORK PXP</a></h2>
 
 
-	
-	
-
-
-	
-
-	    
-	<p >
+<p>
 <span>
-<br >
+<br>
 
 "En el desarrollo de software, un Framework, es una estructura conceptual y tecnológica de soporte y reutilizable, &nbsp;en base a la cual otros proyectos de software son organizados y desarrollados"</span></p>
 <p dir="ltr">&nbsp;PXP es un &nbsp;Framework que proporciona una Arquitectura &nbsp;para la implementación de código, con estructuras y rutinas comunes prefabricadas, que facilitan el trabajo de desarrollo y mantenimiento, &nbsp;incrementando &nbsp;la calidad de los productos que soporta</p>
