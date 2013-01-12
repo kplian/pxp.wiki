@@ -93,48 +93,6 @@
 </table>
 </div>
 <div dir="ltr">&nbsp;</div>
-<div dir="ltr"><strong>Como Instalar</strong></div>
-<div dir="ltr"><strong><br></strong></div>
-<div dir="ltr"><strong><a href="/index.php/es/topmenu-productos/pxp?id=88">Manual de instalación FRAMEWORK PXP</a></strong></div>
-<div dir="ltr" style="text-align: center;"><strong></strong></div>
-<div dir="ltr" style="text-align: center;"><strong><br></strong></div>
-<div dir="ltr"><strong><br></strong></div>
-<div dir="ltr">&nbsp;</div>
-<div dir="ltr">&nbsp;</div>
-<p dir="ltr">&nbsp;</p>
-<p dir="ltr">&nbsp;</p>
-<p dir="ltr">&nbsp;</p>
-<p dir="ltr"><span><strong><br></strong></span></p>
-<p dir="ltr"><span><strong><br></strong></span></p> 
-	<script type="text/javascript">
-&lt;!--
-var jcomments=new JComments(87, 'com_content','/index.php/es/component/jcomments/');
-jcomments.setList('comments-list');
-//--&gt;
-</script>
-<div id="jc">
-<div id="comments"></div>
-<h4>Escribir un comentario</h4>
-<a href="#addcomments" id="addcomments"></a>
-<form action="javascript:void(null);" name="comments-form" id="comments-form">
-<p>
-	<span>
-		<input type="text" tabindex="1" size="22" maxlength="20" value="" name="name" id="comments-form-name">
-		<label for="comments-form-name">Nombre (requerido)</label>
-	</span>
-</p>
-<p>
-	<span>
-		<input type="text" tabindex="2" size="22" value="" name="email" id="comments-form-email">
-		<label for="comments-form-email">E-mail (requerido)</label>
-	</span>
-</p>
-<p>
-	<span>
-		<input type="text" tabindex="3" size="22" value="" name="homepage" id="comments-form-homepage">
-		<label for="comments-form-homepage">Sitio web</label>
-	</span>
-</p>
 
-</div></div>
-                                        </div>`
+</div>
+</div>`
