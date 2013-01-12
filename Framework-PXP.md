@@ -46,6 +46,15 @@
 <p dir="ltr">&nbsp;Entre los beneficios principales de estas aplicaciones, se tiene una &nbsp;mejora importante en la experiencia visual, que hacen del uso de la aplicación algo muy sencillo. Ofrecen mejoras en la conectividad y despliegue instantáneo de la aplicación. Agilizan su acceso garantizando la desvinculación de la capa de presentación (se habla de la capa superior del modelo TCP/IP), es decir, acceso a la aplicación desde cualquier computador en cualquier lugar del mundo.</p>
 <p dir="ltr">&nbsp;</p>
 <p dir="ltr"><span>Ejemplos de Interfaces</span></p>
+
+
+<strong>
+<img width="517px;" height="270px;" border="0" src="https://lh5.googleusercontent.com/LJddW_U76ZyXya74QdhXTHT_04b92_TWpXY5aRmeZJxgRlMQlG6KGfXrmVGW7GvAVkqMIlkNI6uE7hUrkXyxvxlsYDNyNKsfZJieFHwRt8AUhkQOt5E">
+<br>
+<br>
+</strong>
+
+
 <p dir="ltr"><strong><strong><br></strong></strong></p>
 
 <p dir="ltr"><strong><strong><strong><span>Requisitos de la Plataforma</span><br><br><span>El sistema ofrecido estará desarrollo con las siguientes herramientas:</span><br><br></strong></strong></strong></p>
