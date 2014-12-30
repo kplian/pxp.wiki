@@ -1,4 +1,13 @@
- Manual de instalación FRAMEWORK PXP
+ ---------------------------------------------------
+Ahora contamos con un instalador automatizado para la ultima versión que corre sobre Centos 6.x y postgres 9.3
+https://github.com/kplian/instalador_framework.pxp
+-----------------------------------------------------
+
+
+
+
+
+Manual de instalación FRAMEWORK PXP
 	
 **INSTALACIÓN  FRAMEWORK PXP**
 
