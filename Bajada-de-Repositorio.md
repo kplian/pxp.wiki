@@ -7,7 +7,7 @@ Tambien tenemos que tener encendido nuestro centOS
 
 Comenzamos entrando o estando dentro de la ubicacion /var/www/html/kerp/
 luego, dentro de esta ubicacion escribimos el comando 'git clone https://github.com/usuario/sis_example.git'
-esperamos a que termine de clonar y nos dirigimos al archivo 'sistemas.txt' el cual se encuentra dentro de la ubicacion en la que estamos(/var/www/html/kerp/)
+esperamos a que termine de clonar y nos dirigimos al archivo 'sistemas.txt' el cual se encuentra dentro de la ubicacion en la que estamos /var/www/html/kerp/
 editamos con vi seguido del nombre del archivo 'sistemas.txt'
 ahi dentro agregamos el nombre del sistema 
 ../../../sis_example/
