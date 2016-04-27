@@ -1,3 +1,3 @@
-[Menu1](https://github.com/kplian/pxp/wiki)
-> [Menu 1.1](https://github.com/kplian/pxp/wiki/Bajada-de-Repositorio)
+[Frameworck PXP](https://github.com/kplian/pxp/wiki)
+> [1.1 Maquina virtual](https://github.com/kplian/pxp/wiki/Bajada-de-Repositorio)
 > > [Menu 1.1.1](https://github.com/kplian/pxp/wiki/hhh)
