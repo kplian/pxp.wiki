@@ -1,4 +1,4 @@
-# 1.1 Instalacion de Aptana Studio3 
+# 1.1 Instalacion de Aptana Studio3 y como hacer la conexion
 En esta primera parte vamos a instalar una de las herramientas necesarias, para la editar el codigo php 
 
 ## Vamos a  iniciar con la instalacion del Aptana Studio3 que usaremos para editar el codigo php durante este curso.¿Y qué es Aptana?
@@ -91,6 +91,38 @@ Y ahora nos parece la venta de instalacion de Aptana, aceptamos los terminos com
 
 ![](https://github.com/kplian/pxp/blob/master/documentacion/img/apt10.png)
 
-Luego de esto se instalara durante unos minutos. Al terminar le damos en 'Finish' y  listo. hasta acá esta primera parte
+Luego de esto se instalara durante unos minutos. Al terminar le damos en 'Finish' y  listo.
 
 ![](https://github.com/kplian/pxp/blob/master/documentacion/img/apt11.png)
+
+Ahora podemos entrar al Aptana y vamos al menu Windows->Show View->Remote
+
+![](https://github.com/kplian/pxp/blob/master/documentacion/img/apt11-1.png)
+
+
+luego le damos click donde señala la flechita
+
+![](https://github.com/kplian/pxp/blob/master/documentacion/img/apt12.png)
+
+les aparecera asi, pero vamos a cambiarlo
+
+![](https://github.com/kplian/pxp/blob/master/documentacion/img/apt12-1.png)
+
+bueno aca puse todo lo que tienen que hacer, en la imagen.
+
+![](https://github.com/kplian/pxp/blob/master/documentacion/img/apt14.png)
+
+luego de hacer lo anterior le dan al boton Test
+
+![](https://github.com/kplian/pxp/blob/master/documentacion/img/apt15.png)
+
+
+![](https://github.com/kplian/pxp/blob/master/documentacion/img/apt16.png)
+
+
+![](https://github.com/kplian/pxp/blob/master/documentacion/img/apt17.png)
+
+
+![](https://github.com/kplian/pxp/blob/master/documentacion/img/apt18.png)
+
+y ya podemos trabajar :) 
