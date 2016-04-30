@@ -5,7 +5,8 @@
 
 > > [1.3 Instalacion Frameworck PXP](https://github.com/kplian/pxp/wiki/Instalacion-del-Frameworck-PXP)
 
-> [Herramientas Basicas]
+ [Herramientas Basicas]()
+
 > > [Aptana](https://github.com/kplian/pxp/wiki/Herramientas-necesarias-parte1)
 
 > > [EMS for manger PostgreSQL] (https://github.com/kplian/pxp/wiki/EMS-for-Manager-PostgreSQL)
