@@ -28,11 +28,11 @@ luego crearemos una tabla con el lenguaje **sql** dentro de este esquema
 
 ![](https://github.com/kplian/pxp/blob/master/documentacion/img/D2.png)
 
-una vez ejecutada nos creara nuestra tabla con nuestros datos mas los datos que hereda del frameworck 
+una vez ejecutada nos creara nuestra tabla con nuestros datos mas los datos que hereda del framework 
 
 ![](https://github.com/kplian/pxp/blob/master/documentacion/img/D3.png)
 
-ya creada nuestra tabla **Generaremos** su código por el frameworck
+ya creada nuestra tabla **Generaremos** su código por el framework
 
 ingresaremos al **generador** de esta manera 
 
