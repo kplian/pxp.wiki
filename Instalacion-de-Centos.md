@@ -2,7 +2,7 @@
 
 Primer paso es de buscar el ‘ISO’ del sistema operativo CENTOS 6.7 minimal el link de la página donde pueden descargar de acuerdo a su sistema operativo ya sea de 32bits o 64bits 
 
-[Centos.minimal 6.7 / 7 - 64bits/32bits](http://isoredirect.centos.org/centos/6/isos/x86_64 )
+#[Centos.minimal 6.7 / 7 - 64bits/32bits](http://isoredirect.centos.org/centos/6/isos/x86_64 )
 
 Pasos para instalar centos
  
