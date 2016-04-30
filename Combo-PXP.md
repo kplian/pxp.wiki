@@ -6,3 +6,5 @@ Hoy vamos a generar comboBox en el Framework PXP, para ello tenemos que tener un
 estas tablas
 
 ![](https://github.com/kplian/pxp/blob/master/documentacion/img/combo1.png)
+
+[falta...]
