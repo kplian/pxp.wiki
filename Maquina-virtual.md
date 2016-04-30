@@ -11,4 +11,4 @@ Pasamos a utilizarlo y  nos lleva a un avista así de la **aplicación**
 
 Para entender más de Virtual Box dejo este link de manual con un ejemplo para usar esta herramienta
 
-[Manual de VirtuaBox en instalcion de nueva maquina Virtual](http://bd.ub.edu/preservadigital/sites/bd.ub.edu.preservadigital/files/Tutoriales_VirtualBox.pdf)
+#[Manual de VirtuaBox en instalcion de nueva maquina Virtual](http://bd.ub.edu/preservadigital/sites/bd.ub.edu.preservadigital/files/Tutoriales_VirtualBox.pdf)
