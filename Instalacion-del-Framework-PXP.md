@@ -1,4 +1,4 @@
-#1.3.1 PASOS PARA LA INSTALACION DEL  FRAMEWORCK
+#1.3.1 PASOS PARA LA INSTALACION DEL  FRAMEWORK
 
 Para poder instalar el frameworck es de irse al repositorio en git subido ya el link es [Instalar PXP](https://github.com/kplian/instalador_framework.pxp) donde encontraras paso a paso y los requisitos mínimos para poder instalar 
 
@@ -17,7 +17,7 @@ luego copiar este archivo hacer una copia en la misma ruta
 
 ![](https://github.com/kplian/pxp/blob/master/documentacion/img/c2.png)
 
-despues configuramos **eth1** de la siguiente forma ya sea con la ip y mascara que tu le otorgues
+después configuramos **eth1** de la siguiente forma ya sea con la ip y mascara que tu le otorgues
 
 ![](https://github.com/kplian/pxp/blob/master/documentacion/img/c3.png)
 
