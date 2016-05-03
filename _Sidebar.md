@@ -11,6 +11,6 @@
 
 > > [EMS for manger PostgreSQL] (https://github.com/kplian/pxp/wiki/EMS-for-Manager-PostgreSQL)
 
-[Programcion en PXP](https://github.com/kplian/pxp/wiki/Programaci%C3%B3n-en-frameworck-PXP)
+[Programacion en PXP](https://github.com/kplian/pxp/wiki/Programaci%C3%B3n-en-frameworck-PXP)
 
 >>[Generar una interfaz en PXP](https://github.com/kplian/pxp/wiki/Generar-una-vista-en-frameworck-PXP)
