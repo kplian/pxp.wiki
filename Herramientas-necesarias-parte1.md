@@ -10,7 +10,7 @@ Primero, antes de instalar Aptana, tendremos que instalar otro programa para que
 ### Un servidor listo para codificar
 Node es un intérprete Javascript del lado del servidor que cambia la noción de cómo debería trabajar un servidor. Su meta es permitir a un programador construir aplicaciones altamente escalables y escribir código que maneje decenas de miles de conexiones simultáneas en una sólo una máquina física.
 !!!Recuernden, primero instalamos el node antes que el Aptana Studio. 
-## Aca les dejo el zelda de donde pueden  [descargar el node](https://nodejs.org/en/download/)
+## Aca les dejo el link de donde pueden  [descargar el node](https://nodejs.org/en/download/)
 
 ## si pinchan en este link  les llevara a la pagina oficial de Aptana en donde pueden descargar la aplicación ->[instalar Aptana Studio3](http://www.aptana.com/products/studio3/download.html)
 
