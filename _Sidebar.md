@@ -16,3 +16,5 @@
 >>[Generar una interfaz en PXP](https://github.com/kplian/pxp/wiki/Generar-una-vista-en-frameworck-PXP)
 
 >>[ComboBox](https://github.com/kplian/pxp/wiki/Combo-PXP)
+
+>>[Maestro Detalle](https://github.com/kplian/pxp/wiki/Generar-maestro-detalle)
