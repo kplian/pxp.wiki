@@ -28,7 +28,7 @@ dentro de ahí presionamos por donde se encuentra la flecha verde y asi tengamos
 
 ![](https://github.com/kplian/pxp/blob/master/documentacion/img/combo5.png)
 
-ahora bien, podemos hacer join pero es mejor copiar y pegar en el editor, es mas amigablea la hora de editar, entonces copiamos
+ahora bien, podemos hacer join pero es mejor copiar y pegar en el editor, es mas amigable a la hora de editar, entonces copiamos
 
 ![](https://github.com/kplian/pxp/blob/master/documentacion/img/combo6.png)
 
@@ -95,7 +95,7 @@ Dentro de modelo, editamos en MODProducto.php
 
 ![](https://github.com/kplian/pxp/blob/master/documentacion/img/combo20.png)
 
-copiamos esa linea de codigo  y cambiar los datos que son necesarios,estos datos tienen que ser iguales que los que escribimos en el sel_producto (desc_categoria, desc_producto)
+copiamos esa linea de codigo  y cambiar los datos que son necesarios,estos datos tienen que ser iguales que los que escribimos en el sel_producto (desc_categoria, desc_marca)
 
 ![](https://github.com/kplian/pxp/blob/master/documentacion/img/combo21.png)
 
