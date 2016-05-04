@@ -2,8 +2,8 @@
 
 Buenos dias, tardes o noches. sea cual sea la hora en la que estes viendo esta wiki :game_die: 
 
-Hoy vamos a generar comboBox en el Framework PXP, para ello tenemos que tener un sistema creado, con sus vistas y todo eso. tambien tener creada su base de datos en SQLPostgre y poder editar el codigo php en Aptana Studio. Por mi cuenta cree dias atras un sistemas llamado sis_almacen  con el alias 'al'en el que le cree 3 tablas.
-estas tablas, llamadas categoria, marca y producto. La tabla producto es la que recibirá de las tablas categoria y marca sus descripciones, mediante un comboBox. estas tablas tienen  que tener datos llenados para esto.
+Hoy vamos a generar comboBox en el Framework PXP, para ello tenemos que tener un sistema creado, con sus vistas y todo eso. tambien tener creada su base de datos en SQLPostgre. Por mi cuenta cree dias atras un sistemas llamado sis_almacen  con el alias 'al'en el que le cree 3 tablas.
+estas tablas, llamadas categoria, marca y producto. La tabla producto es la que recibirá de las tablas categoria y marca, sus descripciones mediante un comboBox. estas tablas tienen  que tener datos llenados para esto.
 
 Bueno empecemos!
 
@@ -11,11 +11,11 @@ En esta imagen pueden observar mi pequeño sistema almacen, en el estan esas 3 t
 
 ![](https://github.com/kplian/pxp/blob/master/documentacion/img/combo1.png)
 
-en esta imagen pueden ver que me muestra este error que se debe a que no tengo el codigo del comboBox.ahi mismo lo indica.
+en esta imagen pueden ver que me muestra este error que se debe a que no tengo el codigo del comboBox.ahi mismo lo indica. pero no se alarmen, no hay drama. eso es lo que vamos a corregir.
 
 ![](https://github.com/kplian/pxp/blob/master/documentacion/img/combo2.png)
 
-Bien, lo que vamos a hacer ahora es entrar al PostgreSQL y buscar el alias de schema de mi sistema este alias es el llamado 'al'.Buscamos dentro de sus funciones  el producto_sel. Siendo este el que recibira los datos de las otras dos tablas con ayuda del comboBox
+Bien, lo que vamos a hacer ahora es entrar al PostgreSQL y buscar el alias de schema de mi sistema este alias es el llamado 'al'.Buscamos dentro de sus funciones  el producto_sel. Siendo este el que recibira los datos de las otras dos tablas con ayuda del comboBox.
 
 
 ![](https://github.com/kplian/pxp/blob/master/documentacion/img/combo3.png)
@@ -43,11 +43,12 @@ pegamos la consulta que copiamos del producto_sel
 bueno acá, ya agregue las líneas que son necesarias para hacer join.
 1º escribimos los join (lo que esta en la parte baja de la imagen)
     Comenzamos escribiendo join, seguido del prefijo de nuestro SISTEMA. En mi caso, el prefijo de mi sistema es 'al' seguido de '.' y el nombre de la tabla la cual queremos hacer join a ella le bautizamos con algun nombre que hace referencia a dicha tabla (tmarca -> mar) es mejor mantenerlo igual que el alias por las dudas. seguido de 'on' el nombre con el que bautizamos a la tabla '.' para lo que sigue tenemos que tener el mismo campo en ambas tablas (tproducto ->> id_marca, tmarca ->> id_marca) seguido del id en comun con la otra tabla(id_marca)  '=' el nombre con el que se bautizo la tabla producto, pueden ver que esta como 'pro' seguido del '.' e id en comun. recuperando lo que queremos con ayuda de sus id. 
+Lo mismo para categoria.
 
 2º declaramos los nombre arriba.
 
 Como ya escribi antes, 'cat' hace referencia a la tabla tcategoria, asi la bautice. Al igual que 'mar' que hace referencia a la tabla tmarca. 
-Comenzamos escribiendo el nombre con el que bautizamos a la tabla (cat)  seguido del nombre del campo que queremos obtener (mi tabla tcategoria tiene los datos id_categoria y nombre, por ello escribo nombre que es el que nos interesa) seguido de 'as ' y descripcion de lo que vamos a recibir (desc_categoria) 
+Comenzamos escribiendo el nombre con el que bautizamos a la tabla (mar)  seguido del nombre del campo que queremos obtener (mi tabla tmarca tiene los datos id_marca y nombre, por ello escribo nombre que es el que nos interesa) seguido de 'as ' y descripcion de lo que vamos a recibir (desc_marca) . lo mismo para categoría.
 
 ![](https://github.com/kplian/pxp/blob/master/documentacion/img/combo9.png)
 
@@ -122,7 +123,7 @@ Aca ya escribi como deberia quedarles si tuviesen el mismo sistema, en la url po
 
 ![](https://github.com/kplian/pxp/blob/master/documentacion/img/combo27.png)
 
-ahora estoy en la ubicacion exacta de donde recibo la lista de categorias registradas (sis_almacen/control/categoria/listarCategoria)
+ahora estoy en la ubicacion exacta de donde recibo la lista de categorias registradas (sis_almacen/control/Categoria/listarCategoria)
 
 ![](https://github.com/kplian/pxp/blob/master/documentacion/img/combo27-1.png)
 
