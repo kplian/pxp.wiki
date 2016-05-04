@@ -14,3 +14,5 @@
 [Programacion en PXP](https://github.com/kplian/pxp/wiki/Programaci%C3%B3n-en-frameworck-PXP)
 
 >>[Generar una interfaz en PXP](https://github.com/kplian/pxp/wiki/Generar-una-vista-en-frameworck-PXP)
+
+>>[ComboBox](https://github.com/kplian/pxp/wiki/Combo-PXP)
