@@ -85,5 +85,11 @@ para identificar nuestro alias correcto debemos irnos ala función **SEL** de es
 
 ![](https://github.com/kplian/pxp/blob/master/documentacion/img/md-13.png)
 
+tomar en cuenta 
+```
+cub.id_banco 
+
+```
+
 ![](https://github.com/kplian/pxp/blob/master/documentacion/img/md-9.png)
 ![](https://github.com/kplian/pxp/blob/master/documentacion/img/md-8.png)
