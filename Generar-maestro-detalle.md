@@ -81,7 +81,7 @@ un detalle muy importante en la parte marcada que veran es uno de los errores ma
 
 ![](https://github.com/kplian/pxp/blob/master/documentacion/img/md-12.png)
 
-para identificar nuestro alias correcto debemos irnos ala función **SEL** de esta tabla
+para identificar nuestro alias correcto debemos irnos a la función **SEL** de esta tabla
 
 ![](https://github.com/kplian/pxp/blob/master/documentacion/img/md-13.png)
 
