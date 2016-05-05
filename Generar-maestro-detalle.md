@@ -91,5 +91,19 @@ cub.id_banco
 
 ```
 
+ 
+Este trozo de código permite en evaluar los parámetros   del menú  si esta activo o inactivo 
+si creamos un maestro de detalle de esta tabla débil debemos bloquear su menú parra que solo 
+funcione en el maestro detalle 
+
 ![](https://github.com/kplian/pxp/blob/master/documentacion/img/md-9.png)
+
+
+para ello lo cambiamos por este codigo que lleva la funcion
+
+```
+this.bloquearMenus();
+```
+
+
 ![](https://github.com/kplian/pxp/blob/master/documentacion/img/md-8.png)
