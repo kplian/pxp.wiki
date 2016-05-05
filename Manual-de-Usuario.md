@@ -49,7 +49,15 @@ La lógica general del sistema ERP es anualizada para el manejo de los parámetr
 1. Generar Periodo Subsistema: opcion que genera la gestion y periodos para los sistemas nuevos o creados recientemente.
 2. Periodos: Cada gestion está compuesta por períodos; esta grilla despliega los datos de la Gestión seleccionada en el maestro. Estos registros se crean automaticamente al crear la Gestion. Solo tiene habilitada las opciones de lectura.
 3. Periodo Subsistema: despliega el estado, si está abierto cerrado, de los periodos por cada subsistema, del período seleccionado.
-4. Gestión lista de seleccion d euna gestión especifica.
+4. Gestión: lista de seleccion de una gestión especifica.
 5. Cerrar Período: opcion para cerrar el periodo de un subsistema.
 
 ![](https://github.com/kplian/pxp/blob/master/documentacion/img/mu4.png)
+
+1. Empresa: lista de seleccion de las empresas registradas.
+2. Gestion: definicion de la gestion a registrar.
+3. Moneda: lista de seleccion de las monedas registradas. Define la moneda base de la nueva gestion.
+4. Estado: estado del registro de la gestion nueva.
+
+###2. Centro de Costo
+El centro de costo es un concepto financiero que, sin embargo, es utilizado por los diferentes módulos con insumo inicial para una generación automática de movimientos contables.
