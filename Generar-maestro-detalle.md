@@ -101,9 +101,16 @@ funcione en el maestro detalle
 
 para ello lo cambiamos por este codigo que lleva la funcion
 
+
+
 ```
 this.bloquearMenus();
+
 ```
+
+
 
 
 ![](https://github.com/kplian/pxp/blob/master/documentacion/img/md-8.png)
+
+una vez bloqueado la barra de  menu de la tbla debil podemos dar por terminada la crecion del maestro etakke
