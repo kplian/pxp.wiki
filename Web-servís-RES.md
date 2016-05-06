@@ -83,3 +83,5 @@ sobre este escribiré una etiqueta **script** para comenzar  a programar y poner
 
 
 ```
+
+con este código ya tenemos una respuesta desde nuestro **PXP** cual ira tomando las imágenes de nuestro **PXP**
