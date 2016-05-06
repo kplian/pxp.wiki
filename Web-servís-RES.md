@@ -45,7 +45,7 @@ acá ya lo tengo ubicado
 
 sobre este escribiré una etiqueta **script** para comenzar  a programar y poner lo siguiente 
 
-```
+```javascript
 
    <script>
 
