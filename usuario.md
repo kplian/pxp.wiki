@@ -22,7 +22,7 @@ vista dela tabla usuarios donde veremos todos los que se registran mas con la ta
 Es te botón nos permite crear una persona al crear un **usuario** 
 
 
- ![](https://github.com/kplian/pxp/blob/master/documentacion/img/U5.png)
+ ![](https://github.com/kplian/pxp/blob/master/documentacion/img/U6.png)
 
 
  ![](https://github.com/kplian/pxp/blob/master/documentacion/img/U3.png)
