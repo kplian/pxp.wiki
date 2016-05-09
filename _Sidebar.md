@@ -15,3 +15,7 @@
 > > [3.4 PXP rest](https://github.com/kplian/pxp/wiki/Web-serv%C3%ADs-RES)  
 
 ### Manual de Usuario
+> [1. Seguridad]()
+> [2. Organigrama]()
+> [4. Parametros]()
+> [5. Worflow]()
