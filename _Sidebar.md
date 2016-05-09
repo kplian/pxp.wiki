@@ -5,8 +5,8 @@ Manual Tecnico
 > > [1.3 Instalacion Frameworck PXP](https://github.com/kplian/pxp/wiki/Instalacion-del-Frameworck-PXP)  
 
 > [2. Herramientas Basicas]()
-> > [2.1 Aptana](https://github.com/kplian/pxp/wiki/Herramientas-necesarias-parte1)
-> > [2.2 EMS for manger PostgreSQL] (https://github.com/kplian/pxp/wiki/EMS-for-Manager-PostgreSQL)
+> > [2.1 Aptana](https://github.com/kplian/pxp/wiki/Herramientas-necesarias-parte1)  
+> > [2.2 EMS for manger PostgreSQL] (https://github.com/kplian/pxp/wiki/EMS-for-Manager-PostgreSQL)  
 
 > [3. Programacion en PXP](https://github.com/kplian/pxp/wiki/Programaci%C3%B3n-en-frameworck-PXP)
 > > [3.1 Generar una interfaz en PXP](https://github.com/kplian/pxp/wiki/Generar-una-vista-en-frameworck-PXP)  
