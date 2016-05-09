@@ -17,7 +17,8 @@
 ### Manual de Usuario
 > [1. Seguridad]()
 > > [1.1  Persona](https://github.com/kplian/pxp/wiki/persona)   
-> > [1.2 Usuario](https://github.com/kplian/pxp/wiki/usuario)    
+> > [1.2 Usuario](https://github.com/kplian/pxp/wiki/usuario)  
+  
 > [2. Organigrama]()  
 > [4. Parametros]()  
 > [5. Worflow]()  
