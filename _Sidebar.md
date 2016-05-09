@@ -1,8 +1,8 @@
 Manual Tecnico
 > [1. Instalacion](https://github.com/kplian/pxp/wiki/INSTALACION)
-> > [1.1 Maquina virtual](https://github.com/kplian/pxp/wiki/Maquina-virtual)
-> > [1.2 Instalacion de Centos](https://github.com/kplian/pxp/wiki/Instalacion-de-Centos)
-> > [1.3 Instalacion Frameworck PXP](https://github.com/kplian/pxp/wiki/Instalacion-del-Frameworck-PXP)
+> > [1.1 Maquina virtual](https://github.com/kplian/pxp/wiki/Maquina-virtual)  
+> > [1.2 Instalacion de Centos](https://github.com/kplian/pxp/wiki/Instalacion-de-Centos)  
+> > [1.3 Instalacion Frameworck PXP](https://github.com/kplian/pxp/wiki/Instalacion-del-Frameworck-PXP)  
 
 > [2. Herramientas Basicas]()
 > > [2.1 Aptana](https://github.com/kplian/pxp/wiki/Herramientas-necesarias-parte1)
