@@ -28,3 +28,16 @@ Luego se abrira la pestaña de sistema. En la parte superior de la pestaña pode
 15. Total de registros: despliega el total de registros del conjunto de datos, es decir, la cantidad de registros de todas las páginas.
 
 ![](https://github.com/kplian/pxp/blob/master/documentacion/img/sis3-2.png)
+
+Formulario de ingreso de datos
+
+1. Título del formulario.
+2. Botón para maximizar la ventana.
+3. Botón para cerrar la ventana descartando cualquier dato.
+4. *: el asterisco significa que el dato es de registro obligatorio
+5. Guardar + Nuevo: botón que previamente valida que se hayan registrado los datos obligatorios, y luego almacena los datos en la base de datos, manteniendo abierta la ventana reseteando el valor de todos los campos del formulario.
+6. Guardar + reset: botón que previamente valida que se hayan registrado los datos obligatorios, y luego almacena los datos en la base de datos, manteniendo abierta la ventana reseteando el valor de todos los campos del formulario.
+7. Guardar + Duplicar: botón que previamente valida que se hayan registrado los datos obligatorios, y luego almacena los datos en la base de datos, manteniendo abierta la ventana y conservando los valores de los campos del formulario.
+8. Guardar: botón que previamente valida que se hayan registrado los datos obligatorios, y luego almacena los datos en la base de datos, y cierra la ventana del formulario.
+9. Declinar: botón para cancelar la grabación del nuevo registro, luego cierre de la ventana del formulario.
+
