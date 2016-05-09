@@ -27,4 +27,4 @@ Luego se abrira la pestaña de sistema. En la parte superior de la pestaña pode
 14. Filtro: Mediante este filtro podemos hacer búsquedas mas rápidas.
 15. Total de registros: despliega el total de registros del conjunto de datos, es decir, la cantidad de registros de todas las páginas.
 
-![](https://github.com/kplian/pxp/blob/master/documentacion/img/sis3-1.png)
+![](https://github.com/kplian/pxp/blob/master/documentacion/img/sis3-2.png)
