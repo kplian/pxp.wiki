@@ -25,6 +25,8 @@ Es te botón nos permite crear una persona al crear un **usuario**
  ![](https://github.com/kplian/pxp/blob/master/documentacion/img/U6.png)
 
 
+Al tener dudas para crear una persona ir a  [persona](https://github.com/kplian/pxp/wiki/persona)
+
  ![](https://github.com/kplian/pxp/blob/master/documentacion/img/U3.png)
 
 El siguiente formulario cuenta con los siguientes datos obligatorios : 
@@ -38,3 +40,4 @@ El siguiente formulario cuenta con los siguientes datos obligatorios :
  8. se selecciona la auntentificacion  
  9.  se selecciona el rol que llevara el usuario dentro del framework
 
+En el caso de no  tener el rol que requiere el usuario diríjase a [CREAR ROLES]()
