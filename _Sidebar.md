@@ -9,7 +9,7 @@ Manual Tecnico
 > > [2.2 EMS for manger PostgreSQL] (https://github.com/kplian/pxp/wiki/EMS-for-Manager-PostgreSQL)
 
 > [3. Programacion en PXP](https://github.com/kplian/pxp/wiki/Programaci%C3%B3n-en-frameworck-PXP)
-> > [3.1 Generar una interfaz en PXP](https://github.com/kplian/pxp/wiki/Generar-una-vista-en-frameworck-PXP)
-> > [3.2 ComboBox](https://github.com/kplian/pxp/wiki/Combo-PXP)
-> > [3.3 Maestro Detalle](https://github.com/kplian/pxp/wiki/Generar-maestro-detalle)
-> > [3.4 PXP rest](https://github.com/kplian/pxp/wiki/Web-serv%C3%ADs-RES)
+> > [3.1 Generar una interfaz en PXP](https://github.com/kplian/pxp/wiki/Generar-una-vista-en-frameworck-PXP)  
+> > [3.2 ComboBox](https://github.com/kplian/pxp/wiki/Combo-PXP)  
+> > [3.3 Maestro Detalle](https://github.com/kplian/pxp/wiki/Generar-maestro-detalle)  
+> > [3.4 PXP rest](https://github.com/kplian/pxp/wiki/Web-serv%C3%ADs-RES)  
