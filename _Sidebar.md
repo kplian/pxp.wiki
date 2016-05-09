@@ -18,6 +18,8 @@
 > [1. Seguridad]()
 > > [1.1  Persona](https://github.com/kplian/pxp/wiki/persona)   
 > > [1.2 Usuario](https://github.com/kplian/pxp/wiki/usuario)  
+> > [1.3 Rol](https://github.com/kplian/pxp/wiki/Roles)  
+> > [1.3 Sistema](https://github.com/kplian/pxp/wiki/Sistema)  
   
 > [2. Organigrama]()  
 > [4. Parametros]()  
