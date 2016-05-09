@@ -16,10 +16,13 @@ vista dela tabla usuarios donde veremos todos los que se registran mas con la ta
 
  ![](https://github.com/kplian/pxp/blob/master/documentacion/img/U1.png)
 
-Al ingresar a la pestaña manda al siguiente formulario pero con un link 
-agregado para seleccionar o crear a la persona a la vez que creamos un  **usuario**
 
- ![](https://github.com/kplian/pxp/blob/master/documentacion/img/U2.png)
+ ![](https://github.com/kplian/pxp/blob/master/documentacion/img/U4.png)
+
+Es te botón nos permite crear una persona al crear un **usuario** 
+
+
+ ![](https://github.com/kplian/pxp/blob/master/documentacion/img/U5.png)
 
 
  ![](https://github.com/kplian/pxp/blob/master/documentacion/img/U3.png)
