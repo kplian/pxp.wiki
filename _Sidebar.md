@@ -13,3 +13,5 @@
 > > [3.2 ComboBox](https://github.com/kplian/pxp/wiki/Combo-PXP)  
 > > [3.3 Maestro Detalle](https://github.com/kplian/pxp/wiki/Generar-maestro-detalle)  
 > > [3.4 PXP rest](https://github.com/kplian/pxp/wiki/Web-serv%C3%ADs-RES)  
+
+### Manual de Usuario
