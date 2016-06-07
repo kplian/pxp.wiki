@@ -21,8 +21,8 @@
 > > [1.3 Rol](https://github.com/kplian/pxp/wiki/Roles)  
 > > [1.3 Sistema](https://github.com/kplian/pxp/wiki/Sistema)  
   
-> [2. Organigrama](https://github.com/kplian/pxp/wiki/Organigrama)  
-> > [2.1  Funcionario](https://github.com/kplian/pxp/wiki/funcionario) 
+> [2. Organigrama](https://github.com/kplian/pxp/wiki/Organigrama)    
+> > [2.1  Funcionario](https://github.com/kplian/pxp/wiki/funcionario)    
 > > [2.2  Oficina](https://github.com/kplian/pxp/wiki/oficina) 
 > > [2.3  Categoria y Escala Salarial](https://github.com/kplian/pxp/wiki/categoria) 
 > > [2.4  Tipo de Contrato](https://github.com/kplian/pxp/wiki/tipocontrato) 
