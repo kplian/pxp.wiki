@@ -25,7 +25,7 @@
 > > [2.1  Funcionario](https://github.com/kplian/pxp/wiki/funcionario)    
 > > [2.2  Oficina](https://github.com/kplian/pxp/wiki/oficina)      
 > > [2.3  Categoria y Escala Salarial](https://github.com/kplian/pxp/wiki/categoria)     
-> > [2.4  Tipo de Contrato](https://github.com/kplian/pxp/wiki/tipocontrato)     
+> > [2.4  Tipo de Contrato](https://github.com/kplian/pxp/wiki/Tipo-Contrato)     
 > > [2.5  Unidad Organizacional](https://github.com/kplian/pxp/wiki/unidad)    
 > > [2.6  Cargo](https://github.com/kplian/pxp/wiki/cargo)    
 > > [2.7  Asignacion de Funcionario a Cargo](https://github.com/kplian/pxp/wiki/asignacion)   
