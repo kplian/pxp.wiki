@@ -21,6 +21,6 @@
 > > [1.3 Rol](https://github.com/kplian/pxp/wiki/Roles)  
 > > [1.3 Sistema](https://github.com/kplian/pxp/wiki/Sistema)  
   
-> [2. Organigrama]()  
+> [2. Organigrama](https://github.com/kplian/pxp/wiki/Organigrama)  
 > [4. Parametros]()  
 > [5. Worflow]()  
