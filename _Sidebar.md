@@ -28,6 +28,7 @@
 > > [2.4  Tipo de Contrato](https://github.com/kplian/pxp/wiki/tipocontrato)     
 > > [2.5  Unidad Organizacional](https://github.com/kplian/pxp/wiki/unidad)    
 > > [2.6  Cargo](https://github.com/kplian/pxp/wiki/cargo)    
-> > [2.7  Asignacion de Funcionario a Cargo](https://github.com/kplian/pxp/wiki/asignacion)    
-> [4. Parametros]()  
-> [5. Worflow]()  
+> > [2.7  Asignacion de Funcionario a Cargo](https://github.com/kplian/pxp/wiki/asignacion)   
+ 
+> [3. Parametros]()  
+> [4. Worflow]()  
