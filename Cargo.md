@@ -26,7 +26,7 @@ Donde en:
 6. Definir a partir de cuando estara habilitado el cargo apra ser asignado.
 7. En caso de tratarse de un cargo eventual se debe registrar hasta cuando estara habilitado el item para ser asignado.
 
-En la parte inferior de la pantalla se puede asignar el presupuesto con el que se pagara el cargo seleccionado (par planillas de sueldos). Para asignar un nuevo presupuesto se debe presionar el boton nuevo como se ve en la siguiente imagen.
+En la parte inferior de la pantalla se puede asignar el presupuesto con el que se pagara el cargo seleccionado (para planillas de sueldos). Para asignar un nuevo presupuesto se debe presionar el boton nuevo como se ve en la siguiente imagen.
 
 ![Cargo4](https://github.com/kplian/pxp/blob/master/documentacion/img/cargo4.png)
 
