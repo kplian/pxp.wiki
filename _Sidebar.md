@@ -15,7 +15,7 @@
 > > [3.4 PXP rest](https://github.com/kplian/pxp/wiki/Web-serv%C3%ADs-RES)
 
 > [4. ER]() 
-> > [4.1 Sistema de Seguridad](https://github.com/kplian/pxp/wiki/Generar-una-vista-en-frameworck-PXP)
+> > [4.1 Sistema de Seguridad](https://github.com/kplian/pxp/wiki/ER-Sistema-Seguridad)
 
 ### Manual de Usuario
 > [1. Seguridad]()
