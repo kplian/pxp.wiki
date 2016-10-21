@@ -1,22 +1,22 @@
-# Tabla Usuario
+# **Tabla Usuario**
 
 ![prueba](https://github.com/kplian/pxp/blob/master/sis_seguridad/docs/img/segu.tusuario.png)
-##Descripción: 
+##**Descripción:**  
 ###Estructura que se encarga de almacenar los datos de los usuarios que van a poder ingresar a
 ###los sistemas que el E.R.P. gestiona.
 
-# Tabla Rol
+# **Tabla Rol**
 
 ![prueba](https://github.com/kplian/pxp/blob/master/sis_seguridad/docs/img/segu.trol.png)
-##Descripción: 
+##**Descripción:**  
 ### Estructura que almacena los datos de los roles gestionados por el E.R.P, cuyos roles permitiran
 ### a un usuario poder manipular el sistema de acuerdo a lo requerido.
 
-# Relacion Usuario-Rol
+# **Relacion Usuario-Rol**
 
 ![prueba](https://github.com/kplian/pxp/blob/master/sis_seguridad/docs/img/segu.tusuario_rol.png)
-##Descripción: 
-###Relación que permite la asignación de un de Roles a un Usuario.
+##**Descripción:** 
+Relación que permite la asignación de un de Roles a un Usuario.
 
 
 
