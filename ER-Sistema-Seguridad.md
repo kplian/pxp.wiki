@@ -1,3 +1,6 @@
+# **Diagrama Entidad-Relación Seguridad**
+![prueba](https://github.com/kplian/pxp/blob/master/sis_seguridad/docs/img/E-R%20%20Seguridad.png)
+***
 # **Tabla Usuario**
 
 ![prueba](https://github.com/kplian/pxp/blob/master/sis_seguridad/docs/img/segu.tusuario.png)
