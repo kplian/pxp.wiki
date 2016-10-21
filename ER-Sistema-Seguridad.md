@@ -22,5 +22,5 @@ Relación que permite la asignación de un de Roles a un Usuario.
 
 ![prueba](https://github.com/kplian/pxp/blob/master/sis_seguridad/docs/img/Procedimiento_almacenado%20.png)
 ##**Descripción:** 
-Las tablas función y subsistema  es el estado de framework   
+Las tablas función y subsistema  es el estado del framework.   
 
