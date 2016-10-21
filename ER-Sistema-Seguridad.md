@@ -29,16 +29,16 @@ Relación que permite almacenar datos de los sistemas actuales, por ejemplo sis_
 
 ***
 
-# **Relacion entre las tablas** 
-**tsubsistema-tfuncion-tgui-trol**
+# **Relacion entre las tablas 
+tsubsistema-tfuncion-tgui-trol**
 ![prueba](https://github.com/kplian/pxp/blob/master/sis_seguridad/docs/img/r_segu.tsubsistema.png)
 ##**Descripción:** 
-
-***
 
 # **Procedimiento Almacenado**    
 
 ![prueba](https://github.com/kplian/pxp/blob/master/sis_seguridad/docs/img/Procedimiento_almacenado%20.png)
 ##**Descripción:** 
 Las tablas función y subsistema  es el estado del framework.   
+
+# **Transacciones Procedimientos**   
 
