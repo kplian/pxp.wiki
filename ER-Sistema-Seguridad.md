@@ -18,5 +18,6 @@ a un usuario poder manipular el sistema de acuerdo a lo requerido.
 ##**Descripción:** 
 Relación que permite la asignación de un de Roles a un Usuario.
 
+# **Procedimiento Almacenado**    
 
 
