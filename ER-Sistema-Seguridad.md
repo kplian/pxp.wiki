@@ -2,21 +2,36 @@
 
 ![prueba](https://github.com/kplian/pxp/blob/master/sis_seguridad/docs/img/segu.tusuario.png)
 ##**Descripción:**  
-Estructura que se encarga de almacenar los datos de los usuarios que van a poder ingresar a
-los sistemas que el E.R.P. gestiona.
+Estructura que se encarga de almacenar los campos comunes a un usuario  que son nick o cuenta y la contraseña  que van a ser exigidos para poder ingresar a los sistemas que el E.R.P. gestiona.
+
+***
 
 # **Tabla Rol**
 
 ![prueba](https://github.com/kplian/pxp/blob/master/sis_seguridad/docs/img/segu.trol.png)
 ##**Descripción:**  
-Estructura que almacena los datos de los roles gestionados por el E.R.P, cuyos roles permitiran
-a un usuario poder manipular el sistema de acuerdo a lo requerido.
+Estructura que almacena los datos de los roles gestionados por el E.R.P, cuyos roles permiten a un usuario poder manipular los sistema, tareas como INSERTAR, MODIFICAR, ELIMINAR datos a los cuales tiene acceso de  acuerdo a al cargo que desempeña el Usuario.
+
+***
 
 # **Relacion Usuario-Rol**
 
 ![prueba](https://github.com/kplian/pxp/blob/master/sis_seguridad/docs/img/segu.tusuario_rol.png)
 ##**Descripción:** 
-Relación que permite la asignación de un de Roles a un Usuario.
+Relación que permite la asignación  de Roles a un Usuario para poder realizar tareas asignadas por medio de Entidad Rol.
+
+***
+
+# **Tabla Subsistema**
+![prueba](https://github.com/kplian/pxp/blob/master/sis_seguridad/docs/img/segu.tsubsistema.png)
+##**Descripción:** 
+Relación que permite almacenar datos de los sistemas actuales, por ejemplo sis_presupuestos, sis_adquisiciones, sis_organigrama, sis_parametros.
+
+***
+
+# **Relacion entre las tablas tsubsistema-tfuncion-tgui-trol**
+![prueba](https://github.com/kplian/pxp/blob/master/sis_seguridad/docs/img/r_segu.tsubsistema.png)
+##**Descripción:** 
 
 # **Procedimiento Almacenado**    
 
