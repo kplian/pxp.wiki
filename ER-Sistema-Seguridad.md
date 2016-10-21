@@ -29,7 +29,7 @@ Relación que permite almacenar datos de los sistemas actuales, por ejemplo sis_
 
 ***
 
-# **Relacion entre las tablas 
+# **Relacion entre las tablas** 
 **tsubsistema-tfuncion-tgui-trol**
 ![prueba](https://github.com/kplian/pxp/blob/master/sis_seguridad/docs/img/r_segu.tsubsistema.png)
 ##**Descripción:** 
