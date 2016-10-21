@@ -20,4 +20,5 @@ Relación que permite la asignación de un de Roles a un Usuario.
 
 # **Procedimiento Almacenado**    
 
+![](pxp/sis_seguridad/docs/img/Procedimiento_almacenado .png)
 
