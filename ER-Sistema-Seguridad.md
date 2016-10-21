@@ -6,5 +6,5 @@
 
 ![prueba](https://github.com/kplian/pxp/blob/master/sis_seguridad/docs/img/segu.trol.png)
 
-![prueba](https://github.com/kplian/pxp/blob/master/sis_seguridad/docs/1%20ITIN-FACTURA.jpg)
+
 
