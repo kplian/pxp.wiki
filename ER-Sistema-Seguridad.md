@@ -42,3 +42,4 @@ Las tablas función y subsistema  es el estado del framework.
 
 # **Transacciones Procedimientos**   
 ![prueba](https://github.com/kplian/pxp/blob/master/sis_seguridad/docs/img/proceso.png)
+##**Descripción:** 
