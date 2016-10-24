@@ -45,7 +45,7 @@ En la tabla gui se guarda toda las interfaces de los sistemas, la tabla estructu
 # **Verificar Registro**
 ![prueba](https://github.com/kplian/pxp/blob/master/sis_seguridad/docs/img/verificar%20registro%20.png)
 ##**Descripción:**    
-La relación de las tablas rol y gui_rol donde el sistema tiene n ajax donde busca la relación.  
+La relación de las tablas rol y gui_rol donde los sistemas tiene un ajax donde busca la relación.  
  
 # **Procedimiento Almacenado**    
 ![prueba](https://github.com/kplian/pxp/blob/master/sis_seguridad/docs/img/Esdado.png)
