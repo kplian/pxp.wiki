@@ -53,6 +53,6 @@ La relación de las tablas rol y gui_rol donde los sistemas tiene un ajax donde 
 La relación de la tablas función y subsistema  es el estado del framework.    
 
 # **Transacciones Procedimientos**   
-![prueba](https://github.com/kplian/pxp/blob/master/sis_seguridad/docs/img/proceso.png)
+![prueba](https://github.com/kplian/pxp/blob/master/sis_seguridad/docs/img/transacciones.png)
 ##**Descripción:** 
 La tabla procedimiento esta relacionado con la tabla funciones donde esta relaciona a mas de una interfaz relacionado con la tabla procedimiento_gui para dar permisos a las interfaces para cada usuario tabla rol_procedimiento_gui relacionado con procedimiento_gui.
