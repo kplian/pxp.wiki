@@ -37,6 +37,11 @@ Relación que permite almacenar datos de los sistemas actuales, por ejemplo sis_
 ![prueba](https://github.com/kplian/pxp/blob/master/sis_seguridad/docs/img/r_segu.tsubsistema.png)
 ##**Descripción:** 
 
+# **Relación tipo árbol** 
+![prueba](https://github.com/kplian/pxp/blob/master/sis_seguridad/docs/img/Relasion%20arbol.png) 
+##**Descripción:** 
+En la tabla gui se guarda toda las interfaces de los sistemas
+
 # **Procedimiento Almacenado**    
 
 ![prueba](https://github.com/kplian/pxp/blob/master/sis_seguridad/docs/img/Esdado.png)
