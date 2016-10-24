@@ -41,7 +41,7 @@ Relación que permite almacenar datos de los sistemas actuales, por ejemplo sis_
 
 ![prueba](https://github.com/kplian/pxp/blob/master/sis_seguridad/docs/img/Procedimiento_almacenado%20.png)
 ##**Descripción:** 
-Las tablas función y subsistema  es el estado del framework.   
+La relación de la tablas función y subsistema  es el estado del framework.    
 
 # **Transacciones Procedimientos**   
 ![prueba](https://github.com/kplian/pxp/blob/master/sis_seguridad/docs/img/proceso.png)
