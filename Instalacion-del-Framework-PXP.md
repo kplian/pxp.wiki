@@ -41,7 +41,7 @@ empezamos a insertar los comandos de acuerdo a los pasos que indica en la págin
 
 **1**
 
-![](https://github.com/kplian/pxp/blob/master/documentacion/img/5.3.png)
+
 
 **2**
 
