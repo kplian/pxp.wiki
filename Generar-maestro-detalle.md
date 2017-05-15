@@ -1,5 +1,6 @@
 #Maestro Detalle
 
+(tenemos un vídeo ecuatorial  acá https://www.youtube.com/watch?v=uUVevOzYDy4)
 
 para generar el maestro detalle necesitamos diferenciar las tablas fuertes de las débiles
 
