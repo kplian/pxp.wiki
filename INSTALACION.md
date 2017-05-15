@@ -1,4 +1,4 @@
-#Instalción
+#Instalación
 
 
 para poder utilizar el framework **PXP** debemos contar con la instalacion de varias herramienta y aplicaciones cuales explicaremos a detalle en este manual  desde su instalacion y que cumplan los requerimientos para el framework 
