@@ -13,6 +13,8 @@
 > > [3.2 ComboBox](https://github.com/kplian/pxp/wiki/Combo-PXP)  
 > > [3.3 Maestro Detalle](https://github.com/kplian/pxp/wiki/Generar-maestro-detalle)  
 > > [3.4 PXP rest](https://github.com/kplian/pxp/wiki/Web-serv%C3%ADs-RES)
+> > [3.5 Gestión de archivos](https://github.com/kplian/pxp/wiki/adm_files)
+
 
 > [4. ER]() 
 > > [4.1 Sistema de Seguridad](https://github.com/kplian/pxp/wiki/ER-Sistema-Seguridad)
