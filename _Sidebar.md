@@ -17,7 +17,7 @@
 
 > [4. ER]() 
 > > [4.1 Sistema de Seguridad](https://github.com/kplian/pxp/wiki/ER-Sistema-Seguridad)
-
+> [4. Cron]() 
 ### Manual de Usuario
 > [1. Seguridad]()
 > > [1.1  Persona](https://github.com/kplian/pxp/wiki/persona)   
