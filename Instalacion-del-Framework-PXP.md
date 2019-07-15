@@ -1,10 +1,10 @@
 #1.3.1 PASOS PARA LA INSTALACION DEL  FRAMEWORK
 
-Para poder instalar el frameworck es de irse al repositorio en git subido ya el link es [Instalar PXP](https://github.com/kplian/instalador_framework.pxp) donde encontraras paso a paso y los requisitos mínimos para poder instalar 
+Para poder instalar el framework es de irse al repositorio en git subido ya el link es [Instalar PXP](https://github.com/kplian/instalador_framework.pxp) donde encontraras paso a paso y los requisitos mínimos para poder instalar 
 
 
 Elemental primero configurar las tarjetas de red de nuestra maquina virtual 
-la **eth0** tiene la siguiente configuracion en
+la **eth0** tiene la siguiente configuración en
 
 **cd /etc/sysconfig/networck-scripts/ifconf-eth0**
 
@@ -29,7 +29,7 @@ Para esta operación la realizaremos por la herramienta putty  cual lo puedes [D
 
 **Dándonos una consola a si y nos conectamos**
 
-cual al pricipio nos pedira el usuario root
+cual al principio nos pedirá el usuario root
 luego pondremos la contraseña de la maquina
 
 ![](https://github.com/kplian/pxp/blob/master/documentacion/img/5.2.png)
