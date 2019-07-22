@@ -31,7 +31,7 @@ donde mi tabla fuerte es **BANCO** y mi tabla débil es **CUENTAS**
 
 
 
-para empezar debemos ingresar al aptana e ir donde nuestros archivos y ejecutar nuestras vistas que usaremos 
+para empezar debemos ingresar al APTANA e ir donde nuestros archivos y ejecutar nuestras vistas que usaremos 
 y agregar el código necesario para poder crear nuestro maestro detalle 
 
 ![](https://github.com/kplian/pxp/blob/master/documentacion/img/md-4.png)
@@ -45,7 +45,7 @@ todo lo que se ve en la imagen son los datos que se llena para unir las dos inte
 
 2. el **TITLE** es el titulo que le damos a la interfaz
 
-3. el **WIDTH** es la proporcion del tamaño que le darás a la interfaz 
+3. el **WIDTH** es la proporción del tamaño que le darás a la interfaz 
 
 4. el **cls** es la clase de la vista que estas agregando 
 
@@ -53,7 +53,7 @@ todo lo que se ve en la imagen son los datos que se llena para unir las dos inte
 
 #AGREGAR CÓDIGO A LA INTERFAZ DÉBIL
 
-en el débil de la misma forma se debe agregar dos condicionales siclo if  cual manejara las funciones de los valores iniciados y la pagina
+en el débil de la misma forma se debe agregar dos condicionales ciclo if  cual manejara las funciones de los valores iniciados y la pagina
 
 como lo verán en la imagen con el id_banco de la tabla fuerte 
 
@@ -100,7 +100,7 @@ funcione en el maestro detalle
 ![](https://github.com/kplian/pxp/blob/master/documentacion/img/md-9.png)
 
 
-para ello lo cambiamos por este codigo que lleva la funcion
+para ello lo cambiamos por este código que lleva la función
 
 
 
@@ -114,4 +114,4 @@ this.bloquearMenus();
 
 ![](https://github.com/kplian/pxp/blob/master/documentacion/img/md-8.png)
 
-una vez bloqueado la barra de  menu de la tbla debil podemos dar por terminada la crecion del maestro etakke
+una vez bloqueado la barra de menú de la tabla débil podemos dar por terminada la creación del maestro detalle
