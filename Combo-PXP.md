@@ -15,7 +15,7 @@ en esta imagen pueden ver que me muestra este error que se debe a que no tengo e
 
 ![](https://github.com/kplian/pxp/blob/master/documentacion/img/combo2.png)
 
-Bien, lo que vamos a hacer ahora es entrar al PostgreSQL y buscar el alias de schema de mi sistema este alias es el llamado 'al'.Buscamos dentro de sus funciones  el producto_sel. Siendo este el que recibira los datos de las otras dos tablas con ayuda del comboBox.
+Bien, lo que vamos a hacer ahora es entrar al PostgreSQL y buscar el alias de schema de mi sistema este alias es el llamado 'al'.Buscamos dentro de sus funciones  el producto_sel. Siendo este el que recibirá los datos de las otras dos tablas con ayuda del comboBox.
 
 
 ![](https://github.com/kplian/pxp/blob/master/documentacion/img/combo3.png)
@@ -24,7 +24,7 @@ entramos en ese archivo para editar la consulta.
 
 ![](https://github.com/kplian/pxp/blob/master/documentacion/img/combo4.png)
 
-dentro de ahí presionamos por donde se encuentra la flecha verde y asi tengamos una mejor vista de pantalla y luego buscamos por donde se encuentre la consulta 
+dentro del panel objeto en la bandeja función de PostgreSQL, presionamos en la barra donde se encuentra la flecha verde y asi la ampliamos para tener una mejor vista del código y luego buscamos por donde se encuentre la consulta 
 
 ![](https://github.com/kplian/pxp/blob/master/documentacion/img/combo5.png)
 
