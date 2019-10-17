@@ -1,15 +1,15 @@
 #Generar una vista en PXP 
 
-para generar una vista debemos crear un sistema primero POR LO cual el nos  mostrara el siguiente formulario para llegar a el primero debemos ingresar a **SEGU** como muestra la imagen 
+Para generar una vista primeramente debemos crear el Sistema al cual va a pertenecer si este aun no existe, para esto debemos ingresar a la opción SEGU como muestra la imagen: 
 
 ![](https://github.com/kplian/pxp/blob/master/documentacion/img/C8.png)
 
-una vez ya desplegado el menu ingresar a **procesos** don de estará la pestaña **sistema**
+una vez desplegado el menú ingresar a **procesos** donde estará la pestaña **sistema**
 
 ![](https://github.com/kplian/pxp/blob/master/documentacion/img/C9.png)
 
 nos mostrara una lista de todos los sistemas ya creados dentro de nuestro **
-PXP** en el cual podemos crear uno nuevo, modificar o eliminar
+PXP** desde donde podremos crear, modificar o eliminar un sistema.
 
 ![](https://github.com/kplian/pxp/blob/master/documentacion/img/C10.png)
 
