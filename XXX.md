@@ -6,12 +6,10 @@ Para generar una vista primeramente debemos crear el Sistema al cual va a perten
 
 una vez desplegado el menú ingresar a **procesos** donde estará la pestaña **sistema**
 
-![](https://github.com/kplian/pxp/blob/master/documentacion/img/C9.png)
 
 nos mostrara una lista de todos los sistemas ya creados dentro de nuestro **
 PXP** desde donde podremos crear, modificar o eliminar un sistema.
 
-![](https://github.com/kplian/pxp/blob/master/documentacion/img/C10.png)
 
 este es el formulario donde se ingresa los datos obligatorios para crear un nuevo sistema 
 
