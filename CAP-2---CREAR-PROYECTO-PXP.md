@@ -28,6 +28,12 @@ salir de postgres pgsql: ```\q```
 
 exit del bash: ```exit```
 
+** Crear archivo con el nombre de ** ```DatosGenerales.php"``` dentro de ```pxp/lib```.
+puedes usar ```DatosGenerales.sample.php```
+con el comando 
+
+```cp DatosGenerales.sample.php DatosGenerales.php```
+
 
 Comando para restaurar database:
 
