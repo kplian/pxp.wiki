@@ -1,1 +1,11 @@
-CAP 2 - CREAR PROYECTO PXP
+Comandos necesarios para crear un proyecto
+
+Dar permisos a apache en los siguientes folders
+
+```setfacl -R -m u:apache:wrx your_path_of_path/uploaded_files```
+
+```setfacl -R -m u:apache:wrx your_path_of_path/reportes_generados```
+
+**despues de crear tu proyecto con sus configuraciones debes ejecutar esto: **
+
+```chcon -Rv --type=httpd_sys_rw_content_t your_path_of_path```
