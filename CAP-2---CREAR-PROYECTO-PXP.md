@@ -24,6 +24,7 @@ crear usuario db: ```CREATE USER dbname_conexion WITH PASSWORD 'dbname_conexion'
 
 Modificar Rol: ```ALTER ROLE dbname_conexion SUPERUSER;```
 
+salir de postgres pgsql: ```\q```
 
 
 Comando para restaurar database:
