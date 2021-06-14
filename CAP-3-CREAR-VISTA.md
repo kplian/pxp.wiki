@@ -22,6 +22,7 @@ header("content-type: text/javascript; charset=UTF-8");
 
 ### Paso 2:
 
+dentro de ```<script>```
 ```
 Phx.vista.myFile=Ext.extend(Phx.gridInterfaz,{
 
