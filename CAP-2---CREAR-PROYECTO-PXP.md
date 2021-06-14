@@ -35,6 +35,13 @@ con el comando
 
 ```cp DatosGenerales.sample.php DatosGenerales.php```
 
+Modificar las variables:
+```$_SESSION["_FOLDER"] = "/kerp2/";```
+
+``` $_SESSION["_CONTRASENA_CONEXION"]       = "dbkerp2_conexion" ;```
+ 
+```$_SESSION["_BASE_DATOS"]= "dbkerp2";```
+
 
 Comando para restaurar database:
 
