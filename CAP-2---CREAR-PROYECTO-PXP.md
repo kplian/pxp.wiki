@@ -26,6 +26,8 @@ Modificar Rol: ```ALTER ROLE dbname_conexion SUPERUSER;```
 
 salir de postgres pgsql: ```\q```
 
+exit del bash: ```exit```
+
 
 Comando para restaurar database:
 
