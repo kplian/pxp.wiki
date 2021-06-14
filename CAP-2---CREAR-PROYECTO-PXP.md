@@ -11,9 +11,6 @@ Dar permisos a apache en los siguientes folders
 ```chcon -Rv --type=httpd_sys_rw_content_t your_path_of_project```
 
 
-Comando para restaurar database:
-
-```your_path_of_project/pxp/utilidades/restaurar_bd/./restaurar_todo.py ```
 
 Comandos psql para crear database y usuario en postgresql:
 
@@ -24,4 +21,12 @@ entramos a psql ```psql```
 crear data database: ```CREATE DATABASE dbname WITH ENCODING='UTF-8';```
 
 crear usuario db: ```CREATE USER dbname_conexion WITH PASSWORD 'dbname_conexion';```
+
+Modificar Rol: ```ALTER ROLE dbname_conexion SUPERUSER;```
+
+
+
+Comando para restaurar database:
+
+```your_path_of_project/pxp/utilidades/restaurar_bd/./restaurar_todo.py ```
 
