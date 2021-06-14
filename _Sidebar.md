@@ -1,1 +1,0 @@
-![PROBLEMAS TECNICOS](https://pbs.twimg.com/media/EXIP0XMUEAAYB92.jpg)
