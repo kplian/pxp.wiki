@@ -1,4 +1,4 @@
-Comandos necesarios para crear un proyecto
+### 1. Comandos necesarios para crear un proyecto
 
 Dar permisos a apache en los siguientes folders
 
@@ -12,7 +12,7 @@ Dar permisos a apache en los siguientes folders
 
 
 
-Comandos psql para crear database y usuario en postgresql:
+### 2. Comandos psql para crear database y usuario en postgresql:
 
 iniciamos postgres ```su postgres -```
 
@@ -28,6 +28,7 @@ salir de postgres pgsql: ```\q```
 
 exit del bash: ```exit```
 
+### 3. Configuraciones Globales
 ** Crear archivo con el nombre de ** ```DatosGenerales.php"``` dentro de ```pxp/lib```.
 puedes usar ```DatosGenerales.sample.php```
 con el comando 
