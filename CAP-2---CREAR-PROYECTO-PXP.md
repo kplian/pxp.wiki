@@ -16,7 +16,7 @@ Dar permisos a apache en los siguientes folders
 
 iniciamos postgres ```su postgres -```
 
-entramos a psql ```psql```
+entramos a psql ```/usr/pgsql-12/bin/psql```
 
 crear data database: ```CREATE DATABASE dbname WITH ENCODING='UTF-8';```
 
