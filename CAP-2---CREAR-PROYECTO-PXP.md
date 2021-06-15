@@ -42,6 +42,7 @@ Modificar las variables:
  
 ```$_SESSION["_BASE_DATOS"]= "dbname";```
 
+crear el archivo en tu root folder ```sistemas.txt```
 
 Comando para restaurar database:
 
