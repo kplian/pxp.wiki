@@ -114,6 +114,25 @@ BEGIN
 
         end;
 
+else
+					     
+		raise exception 'Transaccion inexistente';
+					         
+	end if;
+					
+EXCEPTION
+					
+	WHEN OTHERS THEN
+			v_resp='';
+			v_resp = pxp.f_agrega_clave(v_resp,'mensaje',SQLERRM);
+			v_resp = pxp.f_agrega_clave(v_resp,'codigo_error',SQLSTATE);
+			v_resp = pxp.f_agrega_clave(v_resp,'procedimientos',v_nombre_funcion);
+			raise exception '%',v_resp;
+END;
+$BODY$
+LANGUAGE 'plpgsql' VOLATILE
+COST 100;
+ALTER FUNCTION "cur"."ft_my_file_sel"(integer, integer, character varying, character varying) OWNER TO postgres;
 
 
 ```
