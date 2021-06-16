@@ -14,6 +14,14 @@ sis_ejemplo
 
 ```
 
+ejemplo funciones
+```
+funciones
+    esquema.ft_alguna_vista_ime.sql
+    esquema.ft_alguna_vista_sel.sql
+```
+
+
 ejemplo Vista:
 ```
 vista
