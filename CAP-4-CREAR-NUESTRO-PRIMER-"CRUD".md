@@ -5,6 +5,7 @@ CREATE SCHEMA cur;
 ```
 
 ### paso 2: crear una tabla con herencia tabla pxp
+este script se debe guardar en el patch0001.sql
 ```
 CREATE TABLE cur.tmy_file (
                                               id_my_file SERIAL,
@@ -13,6 +14,111 @@ CREATE TABLE cur.tmy_file (
 ) INHERITS (pxp.tbase);
 
 ```
+
+
+### paso 3: crear nuestra funcion sel y ime.
+la función sel es para obtener datos (SELECT) y la función ime es para INSERTAR, MODIFICAR, ELIMINAR.
+
+función sel cur.ft_my_file_sel.sql
+```
+
+CREATE OR REPLACE FUNCTION "cur"."ft_my_file_sel"(    
+                p_administrador integer, p_id_usuario integer, p_tabla character varying, p_transaccion character varying)
+RETURNS character varying AS
+$BODY$
+/**************************************************************************
+ SISTEMA:        cur
+ FUNCION:         cur.ft_my_file_sel
+ DESCRIPCION:    alguna descripción
+ AUTOR:          (admin)
+ FECHA:            17-04-2020 01:54:37
+ COMENTARIOS:    
+***************************************************************************
+ HISTORIAL DE MODIFICACIONES:
+#ISSUE                FECHA                AUTOR                DESCRIPCION
+ #0                17-04-2020 01:54:37      Favio Figueroa                     Created
+ #
+ ***************************************************************************/
+
+DECLARE
+
+    v_consulta            varchar;
+    v_parametros          record;
+    v_nombre_funcion       text;
+    v_resp                varchar;
+
+BEGIN
+
+    v_nombre_funcion = 'decr.ft_liquidacion_sel';
+    v_parametros = pxp.f_get_record(p_tabla);
+
+    /*********************************    
+     #TRANSACCION:  'CUR_MYFILE_SEL'
+     #DESCRIPCION:    Consulta de datos
+     #AUTOR:        Favio Figueroa
+     #FECHA:        17-04-2020 01:54:37
+    ***********************************/
+
+    if(p_transaccion='CUR_MYFILE_SEL')then
+
+
+        begin
+
+           v_consulta:= 'select tmf.id_my_file,
+						tmf.estado_reg,
+						tmf.some_field,
+						tmf.id_usuario_reg,
+						tmf.fecha_reg,
+						tmf.usuario_ai,
+						tmf.id_usuario_ai,
+						tmf.id_usuario_mod,
+						tmf.fecha_mod,
+						usu1.cuenta as usr_reg,
+						usu2.cuenta as usr_mod
+                         FROM cur.tmy_file tmf
+                         inner join segu.tusuario usu1 on usu1.id_usuario = tmf.id_usuario_reg
+                         left join segu.tusuario usu2 on usu2.id_usuario = tmf.id_usuario_mod
+                          where  ';
+
+--Definicion de la respuesta
+            v_consulta:=v_consulta||v_parametros.filtro;
+            v_consulta:=v_consulta||' order by ' ||v_parametros.ordenacion|| ' ' || v_parametros.dir_ordenacion || ' limit ' || v_parametros.cantidad || ' offset ' || v_parametros.puntero;
+
+            --Devuelve la respuesta
+            return v_consulta;
+
+        end;
+
+    /*********************************
+     #TRANSACCION:  'CUR_MYFILE_CONT'
+     #DESCRIPCION:    Conteo de registros
+     #AUTOR:        Favio Figueroa
+     #FECHA:        17-04-2020 01:54:37
+    ***********************************/
+
+    elsif(p_transaccion='DECR_LIQUI_CONT')then
+
+        begin
+            --Sentencia de la consulta de conteo de registros
+            v_consulta:='select count(tmf.id_my_file)
+                        FROM cur.tmy_file tmf
+                         inner join segu.tusuario usu1 on usu1.id_usuario = tmf.id_usuario_reg
+                         left join segu.tusuario usu2 on usu2.id_usuario = tmf.id_usuario_mod
+                          where  ';
+
+            --Definicion de la respuesta
+            v_consulta:=v_consulta||v_parametros.filtro;
+
+            --Devuelve la respuesta
+            return v_consulta;
+
+        end;
+
+
+
+```
+
+
 
 
 ```
