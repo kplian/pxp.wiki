@@ -46,5 +46,12 @@ crear el archivo en tu root folder ```sistemas.txt```
 
 Comando para restaurar database:
 
-```your_path_of_project/pxp/utilidades/restaurar_bd/./restaurar_todo.py ```
+
+```cd your_path_of_project/pxp/utilidades/restaurar_bd```
+
+```su postgres -```
+
+```./restaurar_todo.py ```
+
+elegir la opción restaurar todo
 
