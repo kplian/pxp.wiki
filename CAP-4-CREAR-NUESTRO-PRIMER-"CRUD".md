@@ -1,7 +1,7 @@
 Para la creación de una vista se debe embeber javascript en un archivo php para poder acceder a todos los recursos necesarios.
-### paso 1: crear un esquema
+### paso 1: crear un esquema ejecutando en postgres o creando un sistema desde interfaz (seguridad->procesos->sistema->nuevo sistema)
 ```
-cur
+CREATE SCHEMA cur;
 ```
 
 ### paso 2: crear una tabla con herencia tabla pxp
