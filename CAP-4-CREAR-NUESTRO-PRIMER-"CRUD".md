@@ -1,6 +1,20 @@
 Para la creación de una vista se debe embeber javascript en un archivo php para poder acceder a todos los recursos necesarios.
+### paso 1: crear un esquema
+```
+cur
+```
 
-### paso 1:
+### paso 2: crear una tabla con herencia tabla pxp
+```
+CREATE TABLE cur.tmy_file (
+                                              id_my_file SERIAL,
+                                              some_field varchar(255),
+                                              CONSTRAINT pk_tmy_file__id_my_file PRIMARY KEY(id_my_file)
+) INHERITS (pxp.tbase);
+
+```
+
+
 ```
 <?php
 /**
